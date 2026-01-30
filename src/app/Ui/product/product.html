@@ -1,0 +1,24 @@
+<div class="container mt-5 mb-5">
+  <div class="row mb-5">
+    <div class="col-12">
+      <h1 class="display-4 fw-bold mb-3">Our Products</h1>
+      <p class="lead text-muted">Discover our innovative products and solutions designed to meet your business needs.</p>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    @for(item of products; track item.id) {
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100" style="border: 1px solid #ddd; border-radius: 8px;">
+          <img src="{{item.image}}" class="card-img-top" alt="{{item.title}}" style="height: 200px; object-fit: cover; border-radius: 8px 8px 0 0;">
+          <div class="card-body">
+            <h5 class="card-title" style="margin-bottom: 10px;">{{item.title}}</h5>
+            <p class="card-text" style="color: #666; font-size: 14px;">{{item.description}}</p>
+            <p style="color: #999; font-size: 12px;">Price: ${{item.price}}</p>
+            <a [routerLink]="['/singleview-list',item.id]" style="color: #0066cc; text-decoration: none;">View Details</a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div style="padding: 20px; max-width: 600px; margin: 0 auto;">
+  <div *ngIf="singleProducts" style="text-align: center;">
+    <img [src]="singleProducts?.image" alt="{{singleProducts?.title}}" style="width: 100%; max-width: 400px; border-radius: 8px; margin-bottom: 20px;">
+    <h2>{{singleProducts?.title}}</h2>
+    <p style="font-size: 18px; color: #0066cc; font-weight: bold;">Price: ${{singleProducts?.price}}</p>
+    <p style="color: #666;">{{singleProducts?.description}}</p>
+    <a href="/product" style="color: #0066cc; text-decoration: none;">← Back to Products</a>
+  </div>
+</div>
